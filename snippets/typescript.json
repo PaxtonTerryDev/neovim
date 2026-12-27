@@ -1,0 +1,8 @@
+{
+  "Arrow function": { "prefix": "af", "body": "const ${1:name} = (${2}) => {\n\t$0\n}" },
+  "Async arrow function": { "prefix": "aaf", "body": "const ${1:name} = async (${2}) => {\n\t$0\n}" },
+  "Interface": { "prefix": "int", "body": "interface ${1:Name} {\n\t$0\n}" },
+  "Type alias": { "prefix": "ty", "body": "type ${1:Name} = $0" },
+  "Import": { "prefix": "imp", "body": "import { $2 } from \"$1\"" },
+  "Console log": { "prefix": "cl", "body": "console.log($0)" }
+}

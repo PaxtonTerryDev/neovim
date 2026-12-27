@@ -1,0 +1,3 @@
+{
+  "Function": { "prefix": "fn", "body": "local function ${1:name}($2)\n\t$0\nend" }
+}
