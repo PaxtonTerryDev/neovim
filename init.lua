@@ -132,6 +132,14 @@ vim.lsp.config("json5ls", {
     settings = { json = { validate = { enable = false } } },
 })
 vim.lsp.enable({ "json5ls" })
+vim.lsp.config("nixd", {
+    settings = {
+        nixd = {
+            formatting = { command = { "nixfmt" } },
+        },
+    },
+})
+vim.lsp.enable({ "nixd" })
 
 --
 -- COLORSCHEME --
